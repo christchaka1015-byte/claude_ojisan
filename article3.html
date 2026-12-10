@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>2026年のNISA枠、使い残していませんか？｜酒呑み父さんの資産台帳</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🍶</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Shippori+Antique+B1&family=Zen+Old+Mincho:wght@400;600&family=DotGothic16&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --paper:#EFE6D8; --paper-dark:#E2D5BF; --paper-edge:#D8C7AA;
+    --ink:#2B2420; --ink-soft:#5B5147;
+    --navy:#2A3B52; --navy-deep:#1E2C3D;
+    --lantern:#C97F1E; --hanko:#A6332B; --sake-green:#5F7A5B;
+  }
+  *{box-sizing:border-box;}
+  body{margin:0; background:var(--paper); color:var(--ink); font-family:'Zen Old Mincho', serif; line-height:1.9;}
+  h1,h2,h3{font-family:'Shippori Antique B1', sans-serif; letter-spacing:.02em;}
+  a{color:inherit;}
+  header{
+    background:var(--navy); color:var(--paper); padding:18px 24px;
+    display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:12px;
+    position:sticky; top:0; z-index:20; border-bottom:3px solid var(--lantern);
+  }
+  .logo{font-family:'Shippori Antique B1', sans-serif; font-size:1.1rem; display:flex; align-items:center; gap:10px;}
+  .logo img{width:32px; height:32px; border-radius:50%; object-fit:cover; border:2px solid var(--lantern);}
+  nav{display:flex; align-items:center;}
+  nav a{text-decoration:none; color:var(--paper); margin-left:20px; font-size:.9rem; opacity:.85;}
+  nav a:hover{opacity:1;}
+  nav a.x-link{display:flex; align-items:center; gap:6px;}
+  nav a.x-link svg{width:14px; height:14px; fill:var(--paper);}
+
+  .article-wrap{max-width:660px; margin:0 auto; padding:56px 24px 30px;}
+  .eyebrow{font-family:'DotGothic16', monospace; font-size:.78rem; color:var(--ink-soft); letter-spacing:.1em;}
+  .article-wrap h1{font-size:1.65rem; line-height:1.5; margin:12px 0 24px;}
+  .lede{color:var(--ink-soft); font-size:.95rem; margin-bottom:36px;}
+
+  table{width:100%; border-collapse:collapse; margin:24px 0; font-size:.9rem; background:#FBF7EF;}
+  th,td{border:1px solid var(--paper-edge); padding:10px 12px; text-align:left;}
+  th{background:var(--paper-dark); font-family:'DotGothic16', monospace; font-weight:400; font-size:.82rem;}
+
+  .article-wrap h2{font-size:1.2rem; margin-top:44px; padding-bottom:8px; border-bottom:2px solid var(--lantern); display:inline-block;}
+  .article-wrap p{margin:16px 0; font-size:.97rem;}
+  .article-wrap ul, .article-wrap ol{padding-left:22px;}
+  .article-wrap li{margin:8px 0; font-size:.95rem;}
+
+  .stat-line{display:flex; align-items:baseline; gap:6px; font-family:'DotGothic16', monospace; font-size:.9rem; margin:12px 0;}
+  .stat-fill{flex:1; border-bottom:1px dotted var(--ink-soft); transform:translateY(-4px);}
+  .stat-value{white-space:nowrap; font-weight:700;}
+  .calc-box{background:#FBF7EF; padding:20px 22px; margin:22px 0; box-shadow:0 8px 20px -14px rgba(30,20,10,.4);}
+
+  .divider{border:none; border-top:2px dashed var(--paper-edge); margin:44px 0 30px;}
+
+  .cta-box{
+    background:#FBF7EF; padding:26px 24px; box-shadow:0 8px 20px -14px rgba(30,20,10,.4);
+    text-align:center; margin:30px 0;
+  }
+  .cta-box p{font-size:.9rem; color:var(--ink-soft); margin-bottom:16px;}
+  .cta{
+    display:inline-flex; align-items:center; gap:10px; background:var(--hanko); color:#FBF7EF;
+    text-decoration:none; padding:13px 22px; font-family:'Shippori Antique B1', sans-serif;
+    font-size:.96rem; border-radius:2px; box-shadow:0 6px 14px -6px rgba(166,51,43,.6);
+    transition:transform .15s ease;
+  }
+  .cta:hover{transform:translateY(-2px);}
+  .disclaimer{font-size:.76rem; color:var(--ink-soft); opacity:.75; margin-top:14px;}
+
+  .prev-link{display:block; max-width:660px; margin:0 auto 70px; padding:0 24px; font-size:.9rem;}
+  .prev-link a{text-decoration:none; border-bottom:1px solid var(--lantern); padding-bottom:2px;}
+
+  footer{background:var(--navy-deep); color:var(--paper); text-align:center; padding:30px 20px; font-size:.78rem; opacity:.7;}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="logo"><img src="profile.png" alt="酒呑み父さん"> 酒呑み父さんの資産台帳</div>
+  <nav>
+    <a href="index.html">ホーム</a>
+    <a href="index.html#menu">記事一覧</a>
+    <a class="x-link" href="https://x.com/claude_ojisan" target="_blank" rel="noopener">
+      <svg viewBox="0 0 24 24"><path d="M18.9 2H22l-7.5 8.6L23.3 22H16.7l-5.2-6.8L5.5 22H2.4l8-9.2L1.4 2h6.8l4.7 6.2L18.9 2zm-1.2 18h1.9L7.4 4h-2l12.3 16z"/></svg>
+    </a>
+  </nav>
+</header>
+
+<div class="article-wrap">
+  <div class="eyebrow">SALARYMAN FATHER'S LEDGER — 第3回</div>
+  <h1>2026年のNISA枠、使い残していませんか？ 受渡日12月30日が本当の締切です</h1>
+  <p class="lede">こんばんは、酒呑み父さんです。12月に入って、XでもInstagramでも「今年のNISA枠、使い残してない？」という投稿が一気に増えました。僕も月10万円をNISAで積み立てている身として、自分の枠を確認してみました。</p>
+
+  <h2>まず、自分の枠を確認してみた</h2>
+  <p>僕の2026年のNISA利用状況（楽天証券、2026年12月10日時点）はこうでした。</p>
+  <div class="calc-box">
+    <div class="stat-line"><span>つみたて投資枠 利用済</span><span class="stat-fill"></span><span class="stat-value">900,000円</span></div>
+    <div class="stat-line"><span>つみたて投資枠 残り</span><span class="stat-fill"></span><span class="stat-value">300,000円</span></div>
+    <div class="stat-line"><span>成長投資枠 利用済</span><span class="stat-fill"></span><span class="stat-value">531,471円</span></div>
+    <div class="stat-line"><span>成長投資枠 残り</span><span class="stat-fill"></span><span class="stat-value">1,868,529円</span></div>
+    <div class="stat-line"><span>2026年の利用合計</span><span class="stat-fill"></span><span class="stat-value">1,431,471円</span></div>
+  </div>
+  <p>年間枠360万円に対して、使ったのは約4割というところです。楽天証券の画面にも「つみたて投資枠を使い切りませんか？ 年末12月18日に注文されます」と出ていました。</p>
+
+  <h2>まず整理：消えるのは「今年の枠」、減らないのは「生涯の枠」</h2>
+  <ul>
+    <li>年間投資枠：360万円（つみたて投資枠120万円＋成長投資枠240万円）</li>
+    <li>生涯の非課税保有限度額：1,800万円（うち成長投資枠は1,200万円まで）</li>
+    <li><strong>使わなかった今年の年間枠は、来年に繰り越せません。</strong></li>
+    <li>ただし、<strong>生涯の1,800万円は、今年の枠を使わなくても減りません。</strong>ここを混同している投稿が多く、Xでも「どっちが減らないのか」というクイズ形式の投稿が話題になっていました。</li>
+  </ul>
+  <p>つまり「枠が余った＝生涯の枠が目減りした」ではありません。焦って埋める理由にはなりません。</p>
+
+  <h2>本当の締切は12月31日ではなく「受渡日12月30日（水）」</h2>
+  <p>2026年は東京証券取引所が12月31日（木）〜2027年1月3日（日）まで休場のため、年内の受渡日は12月30日（水）が最後です。注文した日ではなく、受渡日で年が決まります。</p>
+  <table>
+    <tr><th>商品</th><th>2026年分に入る最終タイミング</th></tr>
+    <tr><td>国内株式・ETF</td><td>12月28日（月）の約定分まで</td></tr>
+    <tr><td>投資信託</td><td>受渡日数により12月18日（金）〜25日（金）の申込が最終</td></tr>
+    <tr><td>米国株式</td><td>12月24日（木）の取引まで（案内ベースのため、証券会社で要確認）</td></tr>
+  </table>
+  <p>投資信託はファンドごとに受渡日数が違うので、注文画面で受渡日が2026年になっているか確認してください。受渡日が2027年になる取引は、2027年分の枠での買い付け扱いになります。</p>
+
+  <h2>使い切る前に確認する3つ</h2>
+  <p>枠を消化する前に、次の3点を確認するよう案内されています。</p>
+  <ol>
+    <li>6か月程度の生活費を、現預金など流動性の高い形で別に確保しているか</li>
+    <li>投資しようとしているのは、5年以上使う予定のないお金か</li>
+    <li>今年すでにNISAで投資した金額（＝残り枠はどれくらいか）</li>
+  </ol>
+  <p>僕の場合は、現預金だけで約868万円あり、生活費の確保はできています。そのうえで判断した結果、つみたて投資枠の残り300,000円は使い切ることにしました（楽天証券の画面では、使い切る注文は12月18日に入る予定です）。一方で成長投資枠の残り約187万円は、焦って埋めません。飲み代（月5万円）を削ってまで枠を埋めるつもりもありません。ここは正直に書きます。</p>
+
+  <h2>来年の積立設定も、今週が締切の証券会社がある</h2>
+  <p>クレジットカード積立の来年分の設定変更は、SBI証券は12月10日（木）、楽天証券は12月12日（土）が目安という案内が出ています。<strong>証券会社ごとに違うので、自分の証券会社の案内で必ず確認してください。</strong></p>
+  <p>僕が積立に使っているカードは<a href="https://ad2.trafficgate.net/t/r/964/1396/318656_398225" target="_blank" rel="nofollow sponsored">楽天カード</a>です。来年もカード積立を続けるなら、設定変更の締切とあわせて、カード自体の準備も早めに済ませておくのが安心です。</p>
+  <p>また、楽天証券のつみたて投資枠には「枠ぎりぎり注文」という、残り枠に合わせて自動調整する機能もあります。設定と入金の期限は証券会社の案内で確認してください。</p>
+
+  <h2>まとめ：僕がやること</h2>
+  <ul>
+    <li>自分の残り枠を証券会社アプリで確認する（済：つみたて残り300,000円／成長残り1,868,529円）</li>
+    <li>生活費・5年以上使わないお金の2点を確認してから、埋めるかどうか決める（済：つみたて投資枠の残り300,000円は使い切る。成長投資枠の残りは今回の決定の対象外）</li>
+    <li>来年の積立設定（金額・カード）が今のままでいいか確認する</li>
+  </ul>
+  <p>「枠を余らせるのが損」という声と、「焦って買った株が下がったら意味がない」という声、Xでは両方出ています。僕は後者をとります。枠は「使えば得」ではなく「良い買い物をした時だけ得」です。</p>
+
+  <hr class="divider">
+
+  <div class="cta-box">
+    <p>ちなみに、私自身が使っているのは楽天証券です。ポイント還元や取扱商品の豊富さ、アプリの使いやすさで選びました。まだ口座を持っていない方は、この機会に検討してみてください。</p>
+    <a class="cta" href="https://ad2.trafficgate.net/t/r/1285/738/318656_398225" target="_blank" rel="nofollow sponsored">楽天証券で口座を開設する →</a>
+    <p class="disclaimer">本記事のリンクはアフィリエイトリンクを含みます。投資は元本割れのリスクがあります。最終的な投資判断はご自身の責任でお願いします。</p>
+  </div>
+</div>
+
+<div class="prev-link"><a href="article2.html">← 前の記事:NISA月10万円、S&amp;P500とオルカンに5万ずつ積み立てることにした話</a></div>
+
+<footer>酒呑み父さんの資産台帳 &copy; 2026</footer>
+
+</body>
+</html>
