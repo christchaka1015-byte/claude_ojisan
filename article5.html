@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>つみたて枠は使い切らなかった。代わりに成長枠で3銘柄買ったら、全部勝ってた｜酒呑み父さんの資産台帳</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🍶</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Shippori+Antique+B1&family=Zen+Old+Mincho:wght@400;600&family=DotGothic16&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --paper:#EFE6D8; --paper-dark:#E2D5BF; --paper-edge:#D8C7AA;
+    --ink:#2B2420; --ink-soft:#5B5147;
+    --navy:#2A3B52; --navy-deep:#1E2C3D;
+    --lantern:#C97F1E; --hanko:#A6332B; --sake-green:#5F7A5B;
+  }
+  *{box-sizing:border-box;}
+  body{margin:0; background:var(--paper); color:var(--ink); font-family:'Zen Old Mincho', serif; line-height:1.9;}
+  h1,h2,h3{font-family:'Shippori Antique B1', sans-serif; letter-spacing:.02em;}
+  a{color:inherit;}
+  header{
+    background:var(--navy); color:var(--paper); padding:18px 24px;
+    display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:12px;
+    position:sticky; top:0; z-index:20; border-bottom:3px solid var(--lantern);
+  }
+  .logo{font-family:'Shippori Antique B1', sans-serif; font-size:1.1rem; display:flex; align-items:center; gap:10px;}
+  .logo img{width:32px; height:32px; border-radius:50%; object-fit:cover; border:2px solid var(--lantern);}
+  nav{display:flex; align-items:center;}
+  nav a{text-decoration:none; color:var(--paper); margin-left:20px; font-size:.9rem; opacity:.85;}
+  nav a:hover{opacity:1;}
+  nav a.x-link{display:flex; align-items:center; gap:6px;}
+  nav a.x-link svg{width:14px; height:14px; fill:var(--paper);}
+
+  .article-wrap{max-width:660px; margin:0 auto; padding:56px 24px 30px;}
+  .eyebrow{font-family:'DotGothic16', monospace; font-size:.78rem; color:var(--ink-soft); letter-spacing:.1em;}
+  .article-wrap h1{font-size:1.65rem; line-height:1.5; margin:12px 0 24px;}
+  .lede{color:var(--ink-soft); font-size:.95rem; margin-bottom:36px;}
+
+  table{width:100%; border-collapse:collapse; margin:24px 0; font-size:.9rem; background:#FBF7EF;}
+  th,td{border:1px solid var(--paper-edge); padding:10px 12px; text-align:left;}
+  th{background:var(--paper-dark); font-family:'DotGothic16', monospace; font-weight:400; font-size:.82rem;}
+
+  .article-wrap h2{font-size:1.2rem; margin-top:44px; padding-bottom:8px; border-bottom:2px solid var(--lantern); display:inline-block;}
+  .article-wrap p{margin:16px 0; font-size:.97rem;}
+  .article-wrap ul, .article-wrap ol{padding-left:22px;}
+  .article-wrap li{margin:8px 0; font-size:.95rem;}
+
+  .stat-line{display:flex; align-items:baseline; gap:6px; font-family:'DotGothic16', monospace; font-size:.9rem; margin:12px 0;}
+  .stat-fill{flex:1; border-bottom:1px dotted var(--ink-soft); transform:translateY(-4px);}
+  .stat-value{white-space:nowrap; font-weight:700;}
+  .calc-box{background:#FBF7EF; padding:20px 22px; margin:22px 0; box-shadow:0 8px 20px -14px rgba(30,20,10,.4);}
+
+  .divider{border:none; border-top:2px dashed var(--paper-edge); margin:44px 0 30px;}
+
+  .cta-box{
+    background:#FBF7EF; padding:26px 24px; box-shadow:0 8px 20px -14px rgba(30,20,10,.4);
+    text-align:center; margin:30px 0;
+  }
+  .cta-box p{font-size:.9rem; color:var(--ink-soft); margin-bottom:16px;}
+  .cta{
+    display:inline-flex; align-items:center; gap:10px; background:var(--hanko); color:#FBF7EF;
+    text-decoration:none; padding:13px 22px; font-family:'Shippori Antique B1', sans-serif;
+    font-size:.96rem; border-radius:2px; box-shadow:0 6px 14px -6px rgba(166,51,43,.6);
+    transition:transform .15s ease;
+  }
+  .cta:hover{transform:translateY(-2px);}
+  .disclaimer{font-size:.76rem; color:var(--ink-soft); opacity:.75; margin-top:14px;}
+
+  .prev-link{display:block; max-width:660px; margin:0 auto 70px; padding:0 24px; font-size:.9rem;}
+  .prev-link a{text-decoration:none; border-bottom:1px solid var(--lantern); padding-bottom:2px;}
+
+  footer{background:var(--navy-deep); color:var(--paper); text-align:center; padding:30px 20px; font-size:.78rem; opacity:.7;}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="logo"><img src="profile.png" alt="酒呑み父さん"> 酒呑み父さんの資産台帳</div>
+  <nav>
+    <a href="index.html">ホーム</a>
+    <a href="index.html#menu">記事一覧</a>
+    <a class="x-link" href="https://x.com/claude_ojisan" target="_blank" rel="noopener">
+      <svg viewBox="0 0 24 24"><path d="M18.9 2H22l-7.5 8.6L23.3 22H16.7l-5.2-6.8L5.5 22H2.4l8-9.2L1.4 2h6.8l4.7 6.2L18.9 2zm-1.2 18h1.9L7.4 4h-2l12.3 16z"/></svg>
+    </a>
+  </nav>
+</header>
+
+<div class="article-wrap">
+  <div class="eyebrow">SALARYMAN FATHER'S LEDGER — 第5回</div>
+  <h1>つみたて枠は使い切らなかった。代わりに成長枠で3銘柄買ったら、全部勝ってた</h1>
+  <p class="lede">2026年のNISA、結末を正直に書きます。つみたて投資枠の残り30万円は、使い切りませんでした。代わりに成長投資枠で、個別株を3銘柄買いました。</p>
+
+  <h2>買った3銘柄と、今のところの成績</h2>
+  <table>
+    <tr><th>銘柄</th><th>購入</th><th>取得金額</th><th>含み益（12/28時点）</th></tr>
+    <tr><td>出前館（2484）2,000株</td><td>12/4</td><td>306,000円</td><td>+50,000円（+16.3%）</td></tr>
+    <tr><td>楽天グループ（4755）300株</td><td>12/4</td><td>160,560円</td><td>+21,270円（+13.2%）</td></tr>
+    <tr><td>ANTHROPIC（ANT）4株</td><td>12/22</td><td>97,435円</td><td>+4,886円（+5.0%）</td></tr>
+  </table>
+  <p>合計563,995円分を買って、含み益は合計+76,156円（+13.5%）。前から持っているスペースXも+10,901円（+16.8%）で、今のところ全部勝ってます。</p>
+
+  <h2>枠を埋めることが目的になっていた</h2>
+  <p>年末になると「枠が余ってる、もったいない」という気持ちが強くなります。でも、枠を埋めるために買うのと、買いたいものを買うのは別の話です。</p>
+  <p>今年の僕の答えは後者でした。つみたて枠は通常の月10万円積立（S&amp;P500に5万円、オルカンに5万円）のままにして、余った分は無理に埋めない。その代わり、成長投資枠で「持ちたい」と思った銘柄を買う。</p>
+  <p>結果がたまたま全部プラスだったのは運もあります。含み益は使えるお金じゃないし、来月にはマイナスかもしれません。それでも「枠に追われて買わなかった」という判断自体は、来年も守りたいところです。</p>
+
+  <h2>2027年もやることは同じ</h2>
+  <ul>
+    <li>NISAは月10万円（S&amp;P500とオルカンに5万円ずつ）</li>
+    <li>飲み代は月5万円を死守</li>
+    <li>息子との時間は最優先</li>
+  </ul>
+  <p>金融資産は約2,578万円（2026年12月時点）。酒はやめずに資産を増やせるか、検証は続きます。</p>
+  <p>※本記事は個人の記録であり、特定銘柄の購入を推奨するものではありません。投資判断はご自身の責任でお願いします。</p>
+
+  <hr class="divider">
+
+  <div class="cta-box">
+    <p>ちなみに、私自身が使っているのは楽天証券です。ポイント還元や取扱商品の豊富さ、アプリの使いやすさで選びました。まだ口座を持っていない方は、この機会に検討してみてください。</p>
+    <a class="cta" href="https://ad2.trafficgate.net/t/r/1285/738/318656_398225" target="_blank" rel="nofollow sponsored">楽天証券で口座を開設する →</a>
+    <p class="disclaimer">本記事のリンクはアフィリエイトリンクを含みます。投資は元本割れのリスクがあります。最終的な投資判断はご自身の責任でお願いします。数字は記事更新時点のものです。内容は個人の記録であって特定の商品・銘柄を推奨するものではありません。</p>
+  </div>
+</div>
+
+<div class="prev-link"><a href="article4.html">← 前の記事:約5か月ぶりの復活報告。金融資産は約2,578万円になっていました</a></div>
+
+<footer>酒呑み父さんの資産台帳 &copy; 2026</footer>
+
+</body>
+</html>
